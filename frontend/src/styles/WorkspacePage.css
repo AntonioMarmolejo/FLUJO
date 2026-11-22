@@ -1,9 +1,4 @@
-/* Los colores salen de las variables de styles/tema.css *//* Clases en BEM: bloque__elemento--modificador. Aquí los estados y variantes se
-   escriben con la clase base delante (.mov__item.mov__item--selected) para que
-   conserven la fuerza que tenían antes del renombre y sigan ganándole a :hover
-   y a las reglas del modo día ([data-theme="light"] .mov__item-inner). */
-
-.ws__wrapper {
+/* Los colores salen de las variables de styles/tema.css */ /* Clases en BEM: bloque__elemento--modificador. Aquí los estados y variantes se   escriben con la clase base delante (.mov__item.mov__item--selected) para que   conserven la fuerza que tenían antes del renombre y sigan ganándole a :hover   y a las reglas del modo día ([data-theme="light"] .mov__item-inner). */.ws__wrapper {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
@@ -2261,6 +2256,56 @@
     flex-shrink: 0;
 }
 
+/*
+RESPONSIVE - Móvil 393px
+*/
+@media (max-width: 393px) {
+    .ws__dial-trigger {
+        margin-right: 50%;
+    }
+
+    .ws__dial-item {
+        margin-right: 50%;
+    }
+}
+
+/*
+RESPONSIVE - Móvil 360px
+*/
+@media (max-width: 360px) {
+    .ws__dial-trigger {
+        margin-right: 100%;
+    }
+
+    .ws__dial-item {
+        margin-right: 100%;
+    }
+}
+
+@media (max-width: 375px) {
+    .ws__dial-trigger {
+        margin-right: 50%;
+    }
+
+    .ws__dial-item {
+        margin-right: 50%;
+    }
+}
+
+/*
+RESPONSIVE - Móvil 400px
+*/
+
+@media (max-width: 400px) {
+    .ws__dial-trigger {
+        margin-right: 50%;
+    }
+
+    .ws__dial-item {
+        margin-right: 50%;
+    }
+}
+
 /* ══════════════════════════════════════════════════════════
    RESPONSIVE — Móvil <= 480px
 ══════════════════════════════════════════════════════════ */
@@ -2281,7 +2326,7 @@
        corte la parte de abajo, donde están los botones de guardar. */
     .modal__card {
         position: fixed;
-        top: 15%;
+        top: 3%;
         max-height: 85vh;
         padding: 20px 16px;
     }
@@ -7071,7 +7116,7 @@
     color: var(--texto);
 }
 .encamino-destino__chip--sugerida::after {
-    content: '';
+    content: "";
     position: absolute;
     top: 3px;
     right: 5px;
