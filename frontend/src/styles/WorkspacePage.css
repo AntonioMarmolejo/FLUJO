@@ -2256,187 +2256,6 @@
     flex-shrink: 0;
 }
 
-/*
-RESPONSIVE - Móvil 393px
-*/
-@media (max-width: 393px) {
-    .ws__dial-trigger {
-        margin-right: 50%;
-    }
-
-    .ws__dial-item {
-        margin-right: 50%;
-    }
-}
-
-/*
-RESPONSIVE - Móvil 360px
-*/
-@media (max-width: 360px) {
-    .ws__dial-trigger {
-        margin-right: 100%;
-    }
-
-    .ws__dial-item {
-        margin-right: 100%;
-    }
-}
-
-@media (max-width: 375px) {
-    .ws__dial-trigger {
-        margin-right: 50%;
-    }
-
-    .ws__dial-item {
-        margin-right: 50%;
-    }
-}
-
-/*
-RESPONSIVE - Móvil 400px
-*/
-
-@media (max-width: 400px) {
-    .ws__dial-trigger {
-        margin-right: 50%;
-    }
-
-    .ws__dial-item {
-        margin-right: 50%;
-    }
-}
-
-/* ══════════════════════════════════════════════════════════
-   RESPONSIVE — Móvil <= 480px
-══════════════════════════════════════════════════════════ */
-@media (max-width: 480px) {
-    .ws__wrapper,
-    .ws__navbar {
-        max-width: 100%;
-    }
-    .modal__fields-row {
-        grid-template-columns: 1fr;
-    }
-    .modal__overlay {
-        padding: 8px;
-        align-items: flex-end;
-    }
-    /* En celular las ventanas aparecen fijas a 15% del borde superior.
-       max-height 85vh (y no 92vh) para que con ese 15% de arriba no se
-       corte la parte de abajo, donde están los botones de guardar. */
-    .modal__card {
-        position: fixed;
-        top: 3%;
-        max-height: 85vh;
-        padding: 20px 16px;
-    }
-    /* Modal de detalle bitácora → siempre centrado */
-    .modal__overlay.modal__overlay--bit-det {
-        align-items: center;
-        padding: 16px;
-    }
-    .modal__overlay.modal__overlay--bit-det .bit__det-card {
-        border-radius: 16px;
-        max-height: 85vh;
-    }
-}
-
-/* ══════════════════════════════════════════════════════════
-   RESPONSIVE — Tablet >= 640px
-══════════════════════════════════════════════════════════ */
-@media (min-width: 640px) {
-    .ws__wrapper {
-        max-width: 768px;
-        box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
-    }
-    .ws__body {
-        padding: 16px 24px 100px;
-    }
-
-    .modal__card {
-        max-width: 460px;
-    }
-
-    .ws__navbar {
-        max-width: 768px;
-    }
-
-    .ws__speed-dial {
-        right: max(16px, calc(50% - 384px + 16px));
-    }
-    .placas__fab {
-        right: max(16px, calc(50% - 384px + 16px));
-    }
-    .export__menu {
-        right: max(80px, calc(50% - 384px + 80px));
-    }
-    .share__menu {
-        right: max(80px, calc(50% - 384px + 80px));
-    }
-    /* Botón scroll-top: alineado al lado izquierdo del FAB (FAB 56px + 4px gap = 60px) */
-    .scroll__top-btn {
-        right: max(76px, calc(50% - 384px + 76px));
-        bottom: 80px;
-    }
-
-    .drawer__panel {
-        width: 300px;
-    }
-
-    .ws__topbar {
-        padding: 14px 24px;
-    }
-}
-
-/* ══════════════════════════════════════════════════════════
-   RESPONSIVE — Desktop >= 1024px
-══════════════════════════════════════════════════════════ */
-@media (min-width: 1024px) {
-    .ws__wrapper {
-        max-width: 1080px;
-    }
-    .ws__body {
-        padding: 20px 32px 100px;
-    }
-    .ws__navbar {
-        max-width: 1080px;
-    }
-
-    .ws__speed-dial {
-        right: max(16px, calc(50% - 540px + 16px));
-    }
-    .placas__fab {
-        right: max(16px, calc(50% - 540px + 16px));
-    }
-    .export__menu {
-        right: max(80px, calc(50% - 540px + 80px));
-    }
-    .share__menu {
-        right: max(80px, calc(50% - 540px + 80px));
-    }
-    .scroll__top-btn {
-        right: max(76px, calc(50% - 540px + 76px));
-        bottom: 80px;
-    }
-
-    .modal__card {
-        max-width: min(40vw, 520px);
-    }
-    .drawer__panel {
-        width: 340px;
-    }
-
-    .ws__topbar {
-        padding: 16px 32px;
-    }
-    .ws__topbar-title {
-        font-size: 18px;
-    }
-    .ws__counter-val {
-        font-size: 36px;
-    }
-}
-
 /* ── Sub-pestañas Movimientos / Bitácora ───────────────── */
 .ws__vista-tabs {
     display: flex;
@@ -7248,4 +7067,149 @@ RESPONSIVE - Móvil 400px
 .bit__export-btn.bit__expandir-btn {
     margin-left: auto;
     margin-right: 8px;
+}
+
+/* ══════════════════════════════════════════════════════════
+   RESPONSIVE — Móvil <= 480px
+══════════════════════════════════════════════════════════ */
+@media (max-width: 480px) {
+    .ws__wrapper,
+    .ws__navbar {
+        max-width: 100%;
+    }
+    .modal__fields-row {
+        grid-template-columns: 1fr;
+    }
+    .modal__overlay {
+        padding: 8px;
+        align-items: flex-end;
+    }
+    /* En celular las ventanas aparecen fijas a 15% del borde superior.
+       max-height 85vh (y no 92vh) para que con ese 15% de arriba no se
+       corte la parte de abajo, donde están los botones de guardar. */
+    .modal__card {
+        position: fixed;
+        top: 3%;
+        max-height: 85vh;
+        padding: 20px 16px;
+    }
+    /* Modal de detalle bitácora → siempre centrado */
+    .modal__overlay.modal__overlay--bit-det {
+        align-items: center;
+        padding: 16px;
+    }
+    .modal__overlay.modal__overlay--bit-det .bit__det-card {
+        border-radius: 16px;
+        max-height: 85vh;
+    }
+
+    .ws__dial-trigger {
+        margin-right: 0; /* la posición real la da right en .ws__speed-dial */
+    }
+
+    .ws__dial-item {
+        margin-right: 20px;
+        margin-left: 24px;
+    }
+
+    .ws__wrapper,
+    .ws__navbar {
+        max-width: 100%;
+    }
+}
+
+/* ══════════════════════════════════════════════════════════
+   RESPONSIVE — Tablet >= 640px
+══════════════════════════════════════════════════════════ */
+@media (min-width: 640px) {
+    .ws__wrapper {
+        max-width: 768px;
+        box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+    }
+    .ws__body {
+        padding: 16px 24px 100px;
+    }
+
+    .modal__card {
+        max-width: 460px;
+    }
+
+    .ws__navbar {
+        max-width: 768px;
+    }
+
+    .ws__speed-dial {
+        right: max(16px, calc(50% - 384px + 16px));
+    }
+    .placas__fab {
+        right: max(16px, calc(50% - 384px + 16px));
+    }
+    .export__menu {
+        right: max(80px, calc(50% - 384px + 80px));
+    }
+    .share__menu {
+        right: max(80px, calc(50% - 384px + 80px));
+    }
+    /* Botón scroll-top: alineado al lado izquierdo del FAB (FAB 56px + 4px gap = 60px) */
+    .scroll__top-btn {
+        right: max(76px, calc(50% - 384px + 76px));
+        bottom: 80px;
+    }
+
+    .drawer__panel {
+        width: 300px;
+    }
+
+    .ws__topbar {
+        padding: 14px 24px;
+    }
+}
+
+/* ══════════════════════════════════════════════════════════
+   RESPONSIVE — Desktop >= 1024px
+══════════════════════════════════════════════════════════ */
+@media (min-width: 1024px) {
+    .ws__wrapper {
+        max-width: 1080px;
+    }
+    .ws__body {
+        padding: 20px 32px 100px;
+    }
+    .ws__navbar {
+        max-width: 1080px;
+    }
+
+    .ws__speed-dial {
+        right: max(16px, calc(50% - 540px + 16px));
+    }
+    .placas__fab {
+        right: max(16px, calc(50% - 540px + 16px));
+    }
+    .export__menu {
+        right: max(80px, calc(50% - 540px + 80px));
+    }
+    .share__menu {
+        right: max(80px, calc(50% - 540px + 80px));
+    }
+    .scroll__top-btn {
+        right: max(76px, calc(50% - 540px + 76px));
+        bottom: 80px;
+    }
+
+    .modal__card {
+        max-width: min(40vw, 520px);
+    }
+    .drawer__panel {
+        width: 340px;
+    }
+
+    .ws__topbar {
+        padding: 16px 32px;
+    }
+    .ws__topbar-title {
+        font-size: 18px;
+    }
+    .ws__counter-val {
+        font-size: 36px;
+    }
 }
